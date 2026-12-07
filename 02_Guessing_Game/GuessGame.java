@@ -3,7 +3,7 @@ public class GuessGame {
     Player p2;
     Player p3;
 
-    public void StartGAme () {
+    public void StartGame () {
         p1 = new Player();
         p2 = new Player();
         p3 = new Player();
