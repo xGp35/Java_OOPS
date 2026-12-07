@@ -4,7 +4,7 @@ class Dog {
     public static void main (String[] args) {
         //make a dog object and access it
         Dog dog1 = new Dog();
-        dog1.bark();
+        dog1.bark();  // dog1 doesn't have a name yest but the bark method uses the name, so this will print "null says Ruff!"
         dog1.name = "Bart";
 
         // Now make a dog array
