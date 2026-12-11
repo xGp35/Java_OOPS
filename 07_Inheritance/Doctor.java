@@ -9,8 +9,10 @@ public class Doctor {
 
 public class FamilyDoctor extends Doctor {
 
+    // worksAtHospital is inherited.
     boolean makesHouseCalls;
 
+    // void treatPatient() is inherited.
     void giveAdvice() {
         // give homespun advice
     }
@@ -18,6 +20,7 @@ public class FamilyDoctor extends Doctor {
 
 public class Surgeon extends Doctor {
 
+    @Override
     void treatPatient() {
         //perform surgery
     }
